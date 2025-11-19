@@ -1,3 +1,4 @@
+'''
 entity( 속성값 종류
 1. position = (x, y, z) : 객체의 좌표를 설정
 2. rotation = 값값: 회전의 각도
@@ -8,3 +9,4 @@ entity( 속성값 종류
 7. collider = 'mesh', 'box' : 충돌판정
 8. visible = T/F : 보이게 안보이게
 )
+'''
